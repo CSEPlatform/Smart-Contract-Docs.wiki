@@ -2,13 +2,13 @@
 
 ![Logo](http://35.247.154.90/img/cse11.83afdd1c.png)
 ## Content
-* [Introduction](https://github.com/halley801/smart-contract-tutorial/wiki/Home/#content)
-  * [What is smart contract?](https://github.com/halley801/smart-contract-tutorial/wiki/Home/#what-is-smart-contract)
-  * [About us](https://github.com/halley801/smart-contract-tutorial/wiki/Home/#about-us)
-* [Getting Started](https://github.com/halley801/smart-contract-tutorial/wiki/Getting-Started-Contract)
-* [How To Choose Templates](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Choose-Templates)
-* [How To Custom Contract](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Custom-Contract)
-* [Write Contract](https://github.com/halley801/smart-contract-tutorial/wiki/Wirte-Contract)
+* [Introduction](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Home/#content)
+  * [What is smart contract?](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Home/#what-is-smart-contract)
+  * [About us](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Home/#about-us)
+* [Getting Started](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Get-Starting-Contract)
+* [How To Choose Templates](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates)
+* [How To Custom Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Custom-Contract)
+* [Write Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Wirte-Contract)
 ## Introduction
 
 ### What is smart contract?
