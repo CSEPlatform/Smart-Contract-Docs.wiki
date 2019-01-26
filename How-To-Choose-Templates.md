@@ -1,10 +1,10 @@
 # Content
-* [Create Contract](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Choose-Templates#1-create-contract)
-* [Choose Field](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Choose-Templates#2-Choose-Field)
-* [Choose Contract Template](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Choose-Templates#3-choose-contract-template)
-* [Quick Setup Contract](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Choose-Templates/#4-quick-setup-contract)
-* [Setup Contract](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Choose-Templates/#5-setup-contract)
-* [ENCRYPTS PRIVATE KEY](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Choose-Templates/#6-encrypts-private-key)
+* [Create Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates#1-create-contract)
+* [Choose Field](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates#2-Choose-Field)
+* [Choose Contract Template](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates#3-choose-contract-template)
+* [Quick Setup Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates/#4-quick-setup-contract)
+* [Setup Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates/#5-setup-contract)
+* [ENCRYPTS PRIVATE KEY](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates/#6-encrypts-private-key)
 ### 1. Create Contract
 > First, click `Create Contract`.
 
