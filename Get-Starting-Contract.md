@@ -14,6 +14,6 @@ After `Sign in`, you will see:
 
 ![licenses](https://i.imgur.com/K8xZIHw.png)
 
-2. With `Functions`, you can `Read contract` or [Write Contract](https://github.com/halley801/smart-contract-tutorial/wiki/Wirte-Contract)
+2. With `Functions`, you can `Read contract` or [Write Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Wirte-Contract)
 
 ![functions](https://i.imgur.com/OrNWGeg.png)
