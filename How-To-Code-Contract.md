@@ -117,6 +117,14 @@ We support you in building code with functions
        return block
    }
    ```
+* `timestamp`
+   This function will return timestamp
+   > Example
+   ```
+   createTimestamp(){
+       return this.timestamp()
+   }
+   ```
 * `payment`
    If you want to use this function, you have to import it before.
    > Example
