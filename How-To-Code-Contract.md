@@ -9,14 +9,14 @@ If you know it, you can pass. If not, you can study it with my suggestions: [`W3
 # Let's start
 
 ## Content
-* [Step 1: Create](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Code-Contract/#step-1-create)
-* [Step 2: Import and Extends](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Code-Contract/_edit#step-1-create)
-* [Step 3: Coding](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Code-Contract/#step-3-coding)
-* [Step 4: Schema](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Code-Contract/#step-4-schema)
-* [Step 5: Write you functions](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Code-Contract/#step-5-write-you-functions)
-* [Step 6: package.json](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Code-Contract#step-6-packagejson)
+* [Step 1: Create](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Code-Contract/#step-1-create)
+* [Step 2: Import and Extends](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Code-Contract/_edit#step-1-create)
+* [Step 3: Coding](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Code-Contract/#step-3-coding)
+* [Step 4: Schema](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Code-Contract/#step-4-schema)
+* [Step 5: Write you functions](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Code-Contract/#step-5-write-you-functions)
+* [Step 6: package.json](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Code-Contract#step-6-packagejson)
 ###  Step 1: Create
-Create a file with extend-file is `.js` and a file [`package.json`](https://github.com/halley801/smart-contract-tutorial/wiki/How-To-Code-Contract/#step-5-packagejson)
+Create a file with extend-file is `.js` and a file [`package.json`](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Code-Contract/#step-5-packagejson)
 
 ![create file](https://i.imgur.com/q5lxxEk.png)
 ### Step 2: Import and Extends
