@@ -5,7 +5,7 @@
 * [Introduction](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Home/#content)
   * [What is smart contract?](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Home/#what-is-smart-contract)
   * [About us](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Home/#about-us)
-* [Getting Started](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Get-Starting-Contract)
+* [Getting Started](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Getting-Started-Contract)
 * [How To Choose Templates](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Choose-Templates)
 * [How To Custom Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/How-To-Custom-Contract)
 * [Write Contract](https://github.com/CSEPlatform/Smart-Contract-Docs/wiki/Wirte-Contract)
