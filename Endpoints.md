@@ -5,6 +5,7 @@
 **Headers**
 
 - authorization - In case your function requires
+- socketKey - key to receive result from server
 
 **Parameters**
 
@@ -22,14 +23,15 @@ _or_
 **Example**
 
 ```
-curl --location --request POST "http://35.247.154.90:8181"
-  --header "Content-Type: application/json" 
-  --header "authorization: `your private key`"
+curl --location --request POST "http://35.247.154.90:8181" \
+  --header "Content-Type: application/json" \
+  --header "authorization: 633f9446af5028b89a730b6fafd11785371fd3dc948311b9ea1a3dfe61739cfb" \
+  --header "socketKey: 4c5c3eb76c7a8368a5ad7bb52f9da0ef7be4552622d6b8e0f59e675af4e77f0d" \
   --data "{
-	"jsonrpc":"2.0",
-	"method":"contract_run",
-	"params":["`your contract address`", "`your function`", `your param`, `your param`],
-	"id":1
+	\"jsonrpc\":\"2.0\",
+	\"method\":\"contract_run\",
+	\"params\":[\"CSE215AAE36983E03699E5BDE3\", \"buyToken\", 2, 2],
+	\"id\":1
 }"
 ```
 
